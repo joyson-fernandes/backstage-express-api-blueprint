@@ -1,5 +1,5 @@
 {
-  "name": "my-demo-app",
+  "name": "${{values.project-name}}",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
