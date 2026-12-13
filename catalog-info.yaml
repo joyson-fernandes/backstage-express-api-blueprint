@@ -1,7 +1,7 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: ${{values.project-name | dump}}
+  name: ${{values.project_name | dump}}
 spec:
   type: service
   owner: ${{values.owner}}
